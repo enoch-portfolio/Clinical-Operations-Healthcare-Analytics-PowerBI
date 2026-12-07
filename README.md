@@ -12,11 +12,16 @@ An interactive, 4-page executive **Microsoft Power BI** dashboard analyzing **3,
 
 | 1. Executive Overview | 2. Financial & Insurance Cost Analytics |
 | :---: | :---: |
-| ![Overview Page](images/01_Overview.png) | ![Financials Page](images/02_Financials.png) |
+| <img width="1651" height="925" alt="Page 1 Overview" src="https://github.com/user-attachments/assets/87ed8323-203f-48cf-9c58-8e3c567560ea" />
+ | <img width="1537" height="867" alt="Page 2 Financial" src="https://github.com/user-attachments/assets/42132212-0420-4e26-94d2-db83f6aa9ab0" />
+ |
 
 | 3. Patient Care & Clinical Outcomes | 4. Executive Insights & Recommendations |
 | :---: | :---: |
-| ![Patient Care Page](images/03_Patient_Care.png) | ![Insights Page](images/04_Insights.png) |
+|<img width="1542" height="870" alt="Page 3 Patient Care" src="https://github.com/user-attachments/assets/a1e989b4-8409-4c96-94b8-cd2df13d5f7a" />
+ | <img width="1540" height="867" alt="Page 4 Insights" src="https://github.com/user-attachments/assets/cfcbcc1c-51bd-4739-a3f0-a9d81e2b90cc" />
+ |
+ 
 
 ---
 
