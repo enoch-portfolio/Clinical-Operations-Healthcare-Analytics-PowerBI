@@ -11,7 +11,8 @@ An interactive, 4-page executive **Microsoft Power BI** dashboard analyzing **3,
 ## 📸 Dashboard Preview
 
 | 1. Executive Overview | 
-| :---: | :---: |
+
+
 | <img width="1651" height="925" alt="Page 1 Overview" src="https://github.com/user-attachments/assets/87ed8323-203f-48cf-9c58-8e3c567560ea" />
 
 | 2. Financial & Insurance Cost Analytics |
