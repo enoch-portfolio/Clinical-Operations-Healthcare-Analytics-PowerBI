@@ -13,14 +13,17 @@ An interactive, 4-page executive **Microsoft Power BI** dashboard analyzing **3,
 1. Executive Overview  
 
  <img width="1651" height="925" alt="Page 1 Overview" src="https://github.com/user-attachments/assets/87ed8323-203f-48cf-9c58-8e3c567560ea" />
+ 
 
  2. Financial & Insurance Cost Analytics
     
   <img width="1537" height="867" alt="Page 2 Financial" src="https://github.com/user-attachments/assets/42132212-0420-4e26-94d2-db83f6aa9ab0" />
+  
  
  3. Patient Care & Clinical Outcomes 
 
 <img width="1542" height="870" alt="Page 3 Patient Care" src="https://github.com/user-attachments/assets/a1e989b4-8409-4c96-94b8-cd2df13d5f7a" />
+
 
 4. Executive Insights & Recommendations 
 
@@ -53,27 +56,6 @@ Healthcare administrators often review patient throughput, insurance billing, an
   * Designed custom high-resolution background wireframes in **PowerPoint** using a unified **Teal (`#0D9488`)**, **Deep Navy (`#0F172A`)**, and **Slate Blue (`#3B82F6`)** palette.
   * Implemented synced rounded-pill slicers (`Month-Year`, `Department`, `Admission Type`, `Insurance Type`) across all pages.
   * Wired up transparent **Page Navigation** buttons on the left sidebar and a global **Reset All Filters** bookmark attached to the settings gear icon.
-
----
-
-## 📂 Repository Structure
-```text
-├── data/
-│   └── Clinical_Data_3000_Rows.xlsx            # Source dataset
-├── docs/
-│   └── Clinical_Healthcare_PowerBI_Design_Documentation.pdf
-├── images/
-│   ├── 01_Overview.png                         # Page 1 screenshot
-│   ├── 02_Financials.png                       # Page 2 screenshot
-│   ├── 03_Patient_Care.png                     # Page 3 screenshot
-│   └── 04_Insights.png                         # Page 4 screenshot
-├── wireframes/
-│   └── Dashboard_Wireframes.pptx               # Custom PowerPoint UI backgrounds
-├── Clinical_Operations_Analytics.pbix          # Complete Power BI Desktop report
-└── README.md
-```
-
----
 
 ## 🚀 How to Use This Project
 1. Clone or download this repository to your local machine.
