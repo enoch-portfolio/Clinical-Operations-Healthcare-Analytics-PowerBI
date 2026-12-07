@@ -1,9 +1,5 @@
 # 🏥 Clinical Operations & Healthcare Financial Analytics (Power BI)
 
-![Power BI](https://shields.io)
-![DAX](https://shields.io)
-![UI/UX](https://shields.io)
-
 An interactive, 4-page executive **Microsoft Power BI** dashboard analyzing **3,000 hospital encounters** and **\$116.9M in total treatment spend** across 6 clinical departments and 10 medical diagnoses. Designed to unify operational efficiency, payer reimbursement dynamics, and clinical quality outcomes into a cohesive, app-like reporting experience.
 
 ---
@@ -42,11 +38,9 @@ Healthcare administrators often review patient throughput, insurance billing, an
 
 ---
 
-## 🔍 Key Analytical Insights
-* **Volume & Capacity:** Tracked **2,970 unique patients** across **3,000 encounters** with an **8.1-day average length of stay**, highlighting seasonal volume peaks and high-throughput clinical units.
-* **Payer & Cost Structure:** Of the **\$116.9M** total treatment spend, **86.1% (\$100.6M)** was covered by insurance providers while **\$23.3M (13.9%)** represented direct patient out-of-pocket payments, with *Hypertension* and *Fracture* emerging as top cost drivers.
-* **Readmission & Follow-Up Risk:** Identified an overall **14.5% readmission rate** (peaking at **19.1% for Hypertension**) alongside a **58.5% follow-up compliance rate** and an average satisfaction score of **3.0 / 5.0**.
+# 🏥 Clinical Operations & Healthcare Financial Analytics (Power BI)
 
+An interactive, 4-page executive **Microsoft Power BI** dashboard analyzing **3,000 hospital encounters** and **\$116.9M in total treatment spend** across 6 clinical departments and 10 medical diagnoses. Designed to unify operational efficiency, payer reimbursement dynamics, and clinical quality outcomes into a cohesive, app-like reporting experience.
 ---
 
 ## 🛠️ Technical Architecture & Features
